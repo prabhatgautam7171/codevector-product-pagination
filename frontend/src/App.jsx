@@ -29,7 +29,7 @@ function App() {
       }
 
       const { data } = await axios.get(
-        "http://localhost:8000/products",
+        "https://codevector-product-pagination-n2i3.onrender.com/products",
         { params }
       );
 
